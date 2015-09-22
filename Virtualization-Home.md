@@ -1,1 +1,1 @@
-This is the study note on Virtualization.hello world!
+This is the study note on Virtualization.
