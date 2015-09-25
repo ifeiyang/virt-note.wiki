@@ -1,5 +1,3 @@
-Welcome to the virt-note wiki!
-
 Virtualization is a general conception. It maybe happens in several levels: platform, OS, application:
 
 * Platform Virtualization
